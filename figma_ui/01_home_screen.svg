@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" style="background:#F0F4F8; font-family:'Inter', -apple-system, sans-serif;">
+  <!-- Status Bar -->
+  <g id="status-bar" fill="#1E293B">
+    <text x="28" y="32" font-size="14" font-weight="600">9:41</text>
+    <path d="M330 22 h18 a2 2 0 0 1 2 2 v6 a2 2 0 0 1 -2 2 h-18 a2 2 0 0 1 -2 -2 v-6 a2 2 0 0 1 2 -2 z" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="332" y="24" width="12" height="6" rx="1" fill="#1E293B"/>
+    <path d="M305 28 a4 4 0 0 1 8 0" stroke="#1E293B" stroke-width="1.5" fill="none"/>
+    <path d="M302 25 a8 8 0 0 1 14 0" stroke="#1E293B" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Header -->
+  <g id="header" transform="translate(20, 56)">
+    <rect x="0" y="2" width="28" height="28" rx="8" fill="#1B2E5C"/>
+    <path d="M8 12 L14 8 L20 12 L14 16 Z" fill="#3B82F6"/>
+    <path d="M8 16 L14 20 L20 16" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+    <text x="36" y="23" font-size="20" font-weight="900" fill="#2E3B8C" letter-spacing="-0.5">COVANT</text>
+  </g>
+
+  <!-- Hero Section -->
+  <g id="hero" transform="translate(20, 114)">
+    <text x="0" y="24" font-size="24" font-weight="800" fill="#1E293B">Selamat Datang di Covant.</text>
+    <text x="0" y="52" font-size="13" fill="#64748B" width="350">
+      <tspan x="0" dy="0">Solusi teknis untuk analisis cakupan antena BTS.</tspan>
+      <tspan x="0" dy="20">Platform terpadu untuk kalkulasi presisi dan</tspan>
+      <tspan x="0" dy="20">visualisasi jaringan seluler.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 1: Let's Calculate -->
+  <g id="card-calculate" transform="translate(20, 224)">
+    <rect width="350" height="150" rx="16" fill="#FFFFFF" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.05))"/>
+    <text x="20" y="34" font-size="17" font-weight="700" fill="#1E293B">Let's Calculate</text>
+    <circle cx="318" cy="28" r="14" fill="#DBEAFE"/>
+    <path d="M315 28 h6 M318 25 l3 3 l-3 3" stroke="#1B2E5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <text x="20" y="64" font-size="12" fill="#64748B">
+      <tspan x="20" dy="0">Mulai perhitungan coverage antena BTS</tspan>
+      <tspan x="20" dy="18">menggunakan model Okumura-Hata untuk hasil presisi.</tspan>
+    </text>
+
+    <!-- Button -->
+    <rect x="20" y="98" width="110" height="38" rx="8" fill="#1B2E5C"/>
+    <text x="75" y="122" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Mulai Hitung</text>
+  </g>
+
+  <!-- Card 2: About Us -->
+  <g id="card-about" transform="translate(20, 390)">
+    <rect width="350" height="150" rx="16" fill="#FFFFFF" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.05))"/>
+    <text x="20" y="34" font-size="17" font-weight="700" fill="#1E293B">About Us</text>
+    <circle cx="318" cy="28" r="14" fill="#DBEAFE"/>
+    <path d="M315 28 h6 M318 25 l3 3 l-3 3" stroke="#1B2E5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <text x="20" y="64" font-size="12" fill="#64748B">
+      <tspan x="20" dy="0">Kenali tim di balik Covant dan mitra kolaborasi</tspan>
+      <tspan x="20" dy="18">kami yang menghadirkan inovasi ini.</tspan>
+    </text>
+
+    <!-- Button -->
+    <rect x="20" y="98" width="110" height="38" rx="8" fill="#1B2E5C"/>
+    <text x="75" y="122" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Lihat Tim</text>
+  </g>
+
+  <!-- Powered By -->
+  <g id="powered-by" transform="translate(195, 600)" text-anchor="middle">
+    <text x="0" y="0" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="1.5">POWERED BY</text>
+    <g transform="translate(0, 16)">
+      <!-- Partner Badges -->
+      <rect x="-130" y="0" width="70" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="-95" y="22" font-size="10" font-weight="700" fill="#1E293B">POLINEMA</text>
+
+      <rect x="-40" y="0" width="80" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="0" y="22" font-size="10" font-weight="800" fill="#2E3B8C">POCAGROUP</text>
+
+      <rect x="60" y="0" width="70" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="95" y="22" font-size="10" font-weight="700" fill="#EAB308">PENS</text>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation Bar -->
+  <g id="bottom-nav" transform="translate(0, 764)">
+    <rect width="390" height="80" fill="#FFFFFF" filter="drop-shadow(0 -2px 10px rgba(0,0,0,0.05))"/>
+    
+    <!-- Tab 1: Home (Active) -->
+    <g transform="translate(48, 14)" text-anchor="middle">
+      <rect x="-24" y="-4" width="48" height="32" rx="16" fill="#DBEAFE"/>
+      <path d="M-6 14 v-8 l6 -5 l6 5 v8 h-4 v-5 h-4 v5 z" fill="#1B2E5C"/>
+      <text x="0" y="44" font-size="10" font-weight="700" fill="#1B2E5C">Home</text>
+    </g>
+
+    <!-- Tab 2: Calculator -->
+    <g transform="translate(146, 14)" text-anchor="middle">
+      <rect x="-8" y="0" width="16" height="20" rx="3" fill="none" stroke="#64748B" stroke-width="1.6"/>
+      <line x1="-5" y1="5" x2="5" y2="5" stroke="#64748B" stroke-width="1.6"/>
+      <circle cx="-3" cy="10" r="1" fill="#64748B"/>
+      <circle cx="3" cy="10" r="1" fill="#64748B"/>
+      <circle cx="-3" cy="15" r="1" fill="#64748B"/>
+      <circle cx="3" cy="15" r="1" fill="#64748B"/>
+      <text x="0" y="44" font-size="10" font-weight="500" fill="#64748B">Calculator</text>
+    </g>
+
+    <!-- Tab 3: History -->
+    <g transform="translate(244, 14)" text-anchor="middle">
+      <circle cx="0" cy="10" r="9" fill="none" stroke="#64748B" stroke-width="1.6"/>
+      <path d="M0 5 v5 l3 2" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="0" y="44" font-size="10" font-weight="500" fill="#64748B">History</text>
+    </g>
+
+    <!-- Tab 4: About -->
+    <g transform="translate(342, 14)" text-anchor="middle">
+      <circle cx="0" cy="10" r="9" fill="none" stroke="#64748B" stroke-width="1.6"/>
+      <circle cx="0" cy="6" r="1" fill="#64748B"/>
+      <line x1="0" y1="9" x2="0" y2="14" stroke="#64748B" stroke-width="1.6"/>
+      <text x="0" y="44" font-size="10" font-weight="500" fill="#64748B">About</text>
+    </g>
+  </g>
+</svg>

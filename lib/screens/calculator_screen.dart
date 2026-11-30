@@ -95,8 +95,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
 
   double _log10(num x) => log(x) / ln10;
 
-  /// Konversi daya pancar dari Watt ke dBm: dBm = 30 + log10(Watt)
-  double _wattToDbm(double watt) => 30 + _log10(watt);
+  /// Konversi daya pancar dari Watt ke dBm: dBm = 30 + 10 * log10(Watt)
+  double _wattToDbm(double watt) => 30 + 10 * _log10(watt);
 
   void _onPtxWattChanged(String value) {
     final w = double.tryParse(value);
@@ -165,7 +165,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
     final jarakKm = pow(10.0, logD).toDouble();
 
     final steps = <_CalcStep>[
-      _CalcStep('Konversi Daya Pancar', '30 + log(Ptx watt)',
+      _CalcStep('Konversi Daya Pancar', '30 + 10·log(Ptx watt)',
           '${ptxDbm.toStringAsFixed(2)} dBm'),
       _CalcStep('MAPL', 'Ptx(dBm) + Gt − Lmisc − RSL',
           '${mapl.toStringAsFixed(2)} dB'),

@@ -200,7 +200,7 @@ class _HistoryDetailDialogState extends State<_HistoryDetailDialog> {
   List<_CalcStep> _steps = [];
 
   double _log10(num x) => log(x) / ln10;
-  double _wattToDbm(double watt) => 30 + _log10(watt);
+  double _wattToDbm(double watt) => 30 + 10 * _log10(watt);
 
   @override
   void initState() {
@@ -253,7 +253,7 @@ class _HistoryDetailDialogState extends State<_HistoryDetailDialog> {
     final logD = (mapl - konstanta) / pembagi;
 
     _steps = [
-      _CalcStep('Konversi Daya Pancar', '30 + log(Ptx watt)',
+      _CalcStep('Konversi Daya Pancar', '30 + 10·log(Ptx watt)',
           '${ptxDbm.toStringAsFixed(2)} dBm'),
       _CalcStep('MAPL', 'Ptx(dBm) + Gt − Lmisc − RSL',
           '${mapl.toStringAsFixed(2)} dB'),
