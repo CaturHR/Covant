@@ -1,0 +1,51 @@
+%%{init: {"theme": "default", "themeVariables": {"background": "transparent"}}}%%
+flowchart TD
+    Start(["Mulai / App Launch"]) --> Init["Inisialisasi SharedPreferences<br/>& Muat Riwayat Lokal"]
+    Init --> Nav["Tampilkan MainNavigation<br/>Bottom Navigation Bar"]
+
+    Nav --> TabSel{"Pilih Menu Tab"}
+
+    %% SUBGRAPH HOME
+    subgraph S_Home ["1. Menu Home"]
+        H1["Home Screen:<br/>Sambutan & Info Fitur"] --> H2{"Pilih Aksi Cepat"}
+        H2 -->|Mulai Hitung| CalcMain
+        H2 -->|Lihat Tim| A1
+    end
+
+    %% SUBGRAPH CALCULATOR
+    subgraph S_Calc ["2. Menu Calculator"]
+        CalcMain["Form Input Parameter:<br/>ht, Gt, Ptx Watt, Lmisc, RSL,<br/>Frekuensi 900 / 1800 MHz"] --> Val{"Validasi<br/>Input?"}
+        Val -->|Tidak Valid| V_Err["Tampilkan SnackBar Peringatan"]
+        V_Err --> CalcMain
+        Val -->|Valid| C_Math1["1. Konversi Daya & MAPL:<br/>• Ptx dBm = 30 + 10*log10 Ptx Watt<br/>• MAPL = Ptx + Gt - Lmisc - RSL"]
+        C_Math1 --> C_Math2["2. Penentuan Model Propagasi:<br/>• f = 900 MHz : Okumura-Hata<br/>• f = 1800 MHz : COST-231 Hata +Cm"]
+        C_Math2 --> C_Math3["3. Komputasi Jarak Jangkauan:<br/>• Pembagi = 44.9 - 6.55*log10 ht<br/>• d = 10 pangkat MAPL - K / Pembagi km"]
+        C_Math3 --> C_Out["4. Tampilkan Hasil & Simpan:<br/>• Kartu Radius Jangkauan & MAPL<br/>• Putar Animasi Tower BTS<br/>• Accordion Step-by-Step Rumus<br/>• Auto-save Riwayat FIFO Maks 20"]
+    end
+
+    %% SUBGRAPH HISTORY
+    subgraph S_Hist ["3. Menu History"]
+        Hist1["Daftar Riwayat Kalkulasi"] --> HistCheck{"Ada Data?"}
+        HistCheck -->|Kosong| HistEmpty["Tampilan Riwayat Kosong"]
+        HistCheck -->|Ada| HistCard["Render Kartu Riwayat"]
+        HistCard --> HistDetail["Ketuk Kartu: Buka Modal Detail,<br/>Rekonstruksi Rumus & Video Animasi"]
+    end
+
+    %% SUBGRAPH ABOUT
+    subgraph S_About ["4. Menu About"]
+        A1["Profil Tim Pengembang:<br/>Frontend & Backend PENS & POLINEMA"] --> A2["Ketuk Anggota: Modal Biodata"]
+        A1 --> A3["Info Kemitraan: POCAGROUP"]
+    end
+
+    TabSel -->|Tab Home| S_Home
+    TabSel -->|Tab Calculator| S_Calc
+    TabSel -->|Tab History| S_Hist
+    TabSel -->|Tab About| S_About
+
+    C_Out -.-> EndApp(["Selesai / Standby Offline"])
+
+    %% Styling
+    style Start fill:#1B2E5C,stroke:#333,stroke-width:1px,color:#fff
+    style EndApp fill:#1B2E5C,stroke:#333,stroke-width:1px,color:#fff
+    style V_Err fill:#FEE2E2,stroke:#DC2626,stroke-width:1px,color:#991B1B
+    style C_Out fill:#DBEAFE,stroke:#1B2E5C,stroke-width:1px,color:#1B2E5C

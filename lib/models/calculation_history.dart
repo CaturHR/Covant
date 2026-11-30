@@ -96,13 +96,6 @@ class CalculationHistory {
     await _save();
   }
 
-  /// Clear all history entries and persist
-  static Future<void> clearAll() async {
-    _entries.clear();
-    notifier.value++;
-    await _save();
-  }
-
   /// Persist current entries to SharedPreferences
   static Future<void> _save() async {
     final prefs = await SharedPreferences.getInstance();
